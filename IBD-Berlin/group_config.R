@@ -1,0 +1,35 @@
+# ------------------------------------------------------------------------------
+# Group definitions and ordering
+# ------------------------------------------------------------------------------
+
+group_definitions <- list(
+  group_test = list(
+    group_col = "group_test",
+    groups = c("IBD", "Controls")
+  ),
+  group_IBD = list(
+    group_col = "group_IBD",
+    groups = c("UC", "UC controls", "CD", "CD controls", "Controls")
+  ),
+  `pre-screening` = list(
+    group_col = "pre-screening",
+    groups = c("CNS AR+", "CNS AR-")
+  )
+)
+
+
+# ------------------------------------------------------------------------------
+# Optional manual comparisons
+# Leave as NULL to generate all pairwise contrasts from the active groups
+# ------------------------------------------------------------------------------
+
+manual_comparisons <- NULL
+manual_longitudinal <- NULL
+
+# Example:
+# manual_comparisons <- list(
+#   c("Erlangen_BL", "Erlangen_W8"),
+#   c("Erlangen_BL", "Erlangen_W12"),
+#   c("Erlangen_BL", "Erlangen_W24")
+# )
+# manual_longitudinal <- c(TRUE, TRUE, TRUE)
